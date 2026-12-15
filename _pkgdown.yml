@@ -1,11 +1,22 @@
 url: https://hugomachadorodrigues.github.io/DroneBioR/
 
 template:
+  opengraph:
+    image:
+      src: man/figures/logo.png
+      alt: "DroneBioR package logo"
+    twitter:
+      creator: "@Hugo_MRodrigues"
+      card: summary_large_image
   bootstrap: 5
   bootswatch: cosmo
 
 development:
   mode: auto
+
+authors:
+  Hugo Machado Rodrigues:
+    href: https://orcid.org/0000-0002-8070-8126
 
 reference:
   - title: "Project setup"

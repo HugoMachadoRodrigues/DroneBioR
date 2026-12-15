@@ -19,7 +19,8 @@ Description: A reproducible R workflow for drone-based biomass research using
     application for interactive exploration. The package targets academic
     and research use.
 License: AGPL (>= 3)
-URL: https://github.com/HugoMachadoRodrigues/DroneBioR
+URL: https://hugomachadorodrigues.github.io/DroneBioR/,
+    https://github.com/HugoMachadoRodrigues/DroneBioR
 BugReports: https://github.com/HugoMachadoRodrigues/DroneBioR/issues
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
