@@ -50,10 +50,10 @@ ix <- compute_spectral_indices(refl)
 proxy <- compute_biomass_proxy(ix)
 out <- tempfile("dronebior-rasters-")
 write_dronebio_rasters(out, refl, ix, proxy)
-#>                                                             reflectance 
-#>   "/tmp/RtmpKWD7a2/dronebior-rasters-274e6d1dd3f/reflectance_bands.tif" 
-#>                                                                 indices 
-#>    "/tmp/RtmpKWD7a2/dronebior-rasters-274e6d1dd3f/spectral_indices.tif" 
-#>                                                           biomass_proxy 
-#> "/tmp/RtmpKWD7a2/dronebior-rasters-274e6d1dd3f/biomass_index_proxy.tif" 
+#>                                                              reflectance 
+#>   "/tmp/RtmpJFC9vL/dronebior-rasters-26134bcd87e3/reflectance_bands.tif" 
+#>                                                                  indices 
+#>    "/tmp/RtmpJFC9vL/dronebior-rasters-26134bcd87e3/spectral_indices.tif" 
+#>                                                            biomass_proxy 
+#> "/tmp/RtmpJFC9vL/dronebior-rasters-26134bcd87e3/biomass_index_proxy.tif" 
 ```

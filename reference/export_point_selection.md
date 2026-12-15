@@ -61,9 +61,9 @@ m <- compute_selection_metrics(pts)
 p <- compute_vertical_profile(pts)
 export_point_selection(pts, m, p, output_dir = tempfile("sel-"))
 #>                                                                            points 
-#>           "/tmp/RtmpKWD7a2/sel-274e72649420/selection_20261215_200851_points.csv" 
+#>           "/tmp/RtmpJFC9vL/sel-2613423f93f3/selection_20261215_212619_points.csv" 
 #>                                                                           metrics 
-#>          "/tmp/RtmpKWD7a2/sel-274e72649420/selection_20261215_200851_metrics.csv" 
+#>          "/tmp/RtmpJFC9vL/sel-2613423f93f3/selection_20261215_212619_metrics.csv" 
 #>                                                                  vertical_profile 
-#> "/tmp/RtmpKWD7a2/sel-274e72649420/selection_20261215_200851_vertical_profile.csv" 
+#> "/tmp/RtmpJFC9vL/sel-2613423f93f3/selection_20261215_212619_vertical_profile.csv" 
 ```
