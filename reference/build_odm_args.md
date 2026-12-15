@@ -172,8 +172,8 @@ args <- build_odm_args(
 )
 head(args)
 #> [1] "run"                       "--rm"                     
-#> [3] "--name"                    "dronebior-RtmpfuJRDB-demo"
-#> [5] "-v"                        "/tmp/RtmpfuJRDB:/datasets"
+#> [3] "--name"                    "dronebior-RtmpKWD7a2-demo"
+#> [5] "-v"                        "/tmp/RtmpKWD7a2:/datasets"
 
 # RGB camera (Sony / DJI / Phantom): no radiometric calibration flag.
 rgb_args <- build_odm_args(

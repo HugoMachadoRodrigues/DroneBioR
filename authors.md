@@ -2,7 +2,8 @@
 
 ## Authors
 
-- **Hugo Machado Rodrigues**. Author, maintainer, copyright holder.
+- **[Hugo Machado Rodrigues](https://orcid.org/0000-0002-8070-8126)**.
+  Author, maintainer, copyright holder.
 
 ## Citation
 

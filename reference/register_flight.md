@@ -64,7 +64,7 @@ register_flight(date = Sys.Date(), project_dir = tempdir(),
                 registry_path = reg)
 list_flights(reg)
 #>           flight_id       date     project_dir notes odm_dataset_subdir
-#> 1 20260813-35e680ad 2026-08-13 /tmp/RtmpfuJRDB    NA                 NA
+#> 1 20261215-0886a297 2026-12-15 /tmp/RtmpKWD7a2    NA                 NA
 #>   odm_project_name
 #> 1               NA
 ```
