@@ -1,6 +1,10 @@
 url: https://hugomachadorodrigues.github.io/DroneBioR/
 
 template:
+  light-switch: true
+  includes:
+    # The site has its own light and dark themes; ask Dark Reader not to re-colour it
+    in_header: <meta name="darkreader-lock">
   opengraph:
     image:
       src: man/figures/logo.png
